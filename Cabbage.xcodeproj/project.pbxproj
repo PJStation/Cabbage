@@ -34,7 +34,7 @@
 		5F4645B4210C71790013ADC3 /* AudioProcessingChain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F46459A210C71790013ADC3 /* AudioProcessingChain.swift */; };
 		5F4645B5210C71790013ADC3 /* TrackConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F46459D210C71790013ADC3 /* TrackConfiguration.swift */; };
 		5F4645B6210C71790013ADC3 /* PHAssetTrackResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F46459E210C71790013ADC3 /* PHAssetTrackResource.swift */; };
-		5F4645B7210C71790013ADC3 /* ImageResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F46459F210C71790013ADC3 /* ImageResource.swift */; };
+		5F4645B7210C71790013ADC3 /* PJImageResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F46459F210C71790013ADC3 /* PJImageResource.swift */; };
 		5F4645B8210C71790013ADC3 /* TrackItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4645A0210C71790013ADC3 /* TrackItem.swift */; };
 		5F4645B9210C71790013ADC3 /* PHAssetImageResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4645A1210C71790013ADC3 /* PHAssetImageResource.swift */; };
 		5F4645BA210C71790013ADC3 /* AVAssetTrackResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4645A2210C71790013ADC3 /* AVAssetTrackResource.swift */; };
@@ -82,7 +82,7 @@
 		5F46459A210C71790013ADC3 /* AudioProcessingChain.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AudioProcessingChain.swift; sourceTree = "<group>"; };
 		5F46459D210C71790013ADC3 /* TrackConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TrackConfiguration.swift; sourceTree = "<group>"; };
 		5F46459E210C71790013ADC3 /* PHAssetTrackResource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PHAssetTrackResource.swift; sourceTree = "<group>"; };
-		5F46459F210C71790013ADC3 /* ImageResource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageResource.swift; sourceTree = "<group>"; };
+		5F46459F210C71790013ADC3 /* PJImageResource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PJImageResource.swift; sourceTree = "<group>"; };
 		5F4645A0210C71790013ADC3 /* TrackItem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TrackItem.swift; sourceTree = "<group>"; };
 		5F4645A1210C71790013ADC3 /* PHAssetImageResource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PHAssetImageResource.swift; sourceTree = "<group>"; };
 		5F4645A2210C71790013ADC3 /* AVAssetTrackResource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AVAssetTrackResource.swift; sourceTree = "<group>"; };
@@ -115,7 +115,7 @@
 			isa = PBXGroup;
 			children = (
 				5F4645A3210C71790013ADC3 /* Resource.swift */,
-				5F46459F210C71790013ADC3 /* ImageResource.swift */,
+				5F46459F210C71790013ADC3 /* PJImageResource.swift */,
 				5F4645A1210C71790013ADC3 /* PHAssetImageResource.swift */,
 				5F46459E210C71790013ADC3 /* PHAssetTrackResource.swift */,
 				5F27CA092270A369008E9CF3 /* PHAssetLivePhotoResource.swift */,
@@ -357,7 +357,7 @@
 				5F4645B2210C71790013ADC3 /* VideoCompositor.swift in Sources */,
 				5F4645AF210C71790013ADC3 /* CompositionProvider.swift in Sources */,
 				5F27CA0A2270A369008E9CF3 /* PHAssetLivePhotoResource.swift in Sources */,
-				5F4645B7210C71790013ADC3 /* ImageResource.swift in Sources */,
+				5F4645B7210C71790013ADC3 /* PJImageResource.swift in Sources */,
 				5F4645A7210C71790013ADC3 /* CompositionGenerator.swift in Sources */,
 				5F4645B1210C71790013ADC3 /* AudioMixer.swift in Sources */,
 				5F4645B5210C71790013ADC3 /* TrackConfiguration.swift in Sources */,

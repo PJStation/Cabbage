@@ -47,19 +47,19 @@ public class CompositionGenerator {
         return imageGenerator
     }
     
-    public func buildExportSession(presetName: String) -> AVAssetExportSession? {
-        let composition = buildComposition()
-        let exportSession = AVAssetExportSession.init(asset: composition, presetName: presetName)
-        exportSession?.videoComposition = buildVideoComposition()
-        exportSession?.audioMix = buildAudioMix()
-        exportSession?.outputURL = {
-            let documentDirectory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).last!
-            let filename = ProcessInfo.processInfo.globallyUniqueString + ".mp4"
-            return documentDirectory.appendingPathComponent(filename)
-        }()
-        exportSession?.outputFileType = AVFileType.mp4
-        return exportSession
-    }
+//    public func buildExportSession(presetName: String) -> AVAssetExportSession? {
+//        let composition = buildComposition()
+//        let exportSession = AVAssetExportSession.init(asset: composition, presetName: presetName)
+//        exportSession?.videoComposition = buildVideoComposition()
+//        exportSession?.audioMix = buildAudioMix()
+//        exportSession?.outputURL = {
+//            let documentDirectory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).last!
+//            let filename = ProcessInfo.processInfo.globallyUniqueString + ".mp4"
+//            return documentDirectory.appendingPathComponent(filename)
+//        }()
+//        exportSession?.outputFileType = AVFileType.mp4
+//        return exportSession
+//    }
     
     // MARK: - Build Composition
     
